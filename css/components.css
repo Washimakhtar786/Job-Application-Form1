@@ -25,10 +25,17 @@
 
 /* 💙 PRIMARY BUTTON (used for main actions like Submit, Next) */
 .btn--primary {
-  background: var(--primary);                    /* Blue background (from base.css variable) */
-  color: white;                                 /* White text color */
-  box-shadow: 0 6px 18px rgba(10,115,255,0.12); /* Light blue shadow under button */
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  box-shadow: 0 8px 20px rgba(79,70,229,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+.btn--primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(79,70,229,0.25);
+}
+
 
 /* 🔘 SMALL ICON BUTTON (for header icons like dark mode toggle) */
 .icon-btn {

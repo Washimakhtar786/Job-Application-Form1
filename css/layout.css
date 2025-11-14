@@ -99,13 +99,35 @@
     align-items: flex-start;                   /* Align to the left */
   }
 
+  .main-nav a:hover {
+  color: var(--primary);
+  transform: translateY(-2px) scale(1.05);
+}
+
+
   .main-nav {
     margin-top: 0.5rem;
   }
 
   .main-nav a {
-    margin: 0 0.5rem 0.5rem 0;                /* Reduce spacing */
-  }
+  position: relative;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
 }
 
 /* 🦶 FOOTER STYLING */

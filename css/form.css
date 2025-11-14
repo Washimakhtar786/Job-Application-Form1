@@ -30,12 +30,18 @@
 
 /* Empty bar background (light gray) */
 .progress-bar {
-  width: 100%;
-  height: 10px;
-  background: #e6eefb;                     /* Light background color */
-  border-radius: 8px;                      /* Rounded ends of progress bar */
-  overflow: hidden;                        /* Keeps inner bar from overflowing */
+  background: #e5e7eb;
+  height: 8px;
+  border-radius: 50px;
 }
+
+#progress {
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.4s ease;
+}
+
 
 /* Blue moving part of the progress bar */
 #progress {
@@ -91,12 +97,22 @@ textarea {
 }
 
 /* ✨ FOCUS EFFECT (when user clicks or tabs into an input) */
-input:focus,
-textarea:focus {
-  border-color: var(--primary);            /* Blue border when focused */
-  box-shadow: 0 6px 18px rgba(10,115,255,0.06); /* Soft glow shadow */
-  outline: none;                           /* Removes default blue outline */
+input, textarea {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.8rem;
+  transition: 0.2s ease;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.04);
 }
+
+input:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow:
+    inset 0 1px 4px rgba(0,0,0,0.08),
+    0 0 0 4px rgba(79,70,229,0.15);
+}
+
 
 /* 🔘 BUTTONS AREA BELOW INPUTS */
 .form-actions {

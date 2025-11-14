@@ -1,10 +1,19 @@
 :root {
-  --primary: #0a73ff;   /* Main blue color used for buttons, progress bar, etc. */
-  --bg: #f6f8fb;        /* Page background color */
-  --card: #ffffff;      /* Form card or white box background */
-  --text: #222;         /* Normal text color (dark gray) */
-  --muted: #6b7280;     /* Lighter gray text (for hints, small text) */
-  --error: #e11d48;     /* Red color for error messages */
+  --primary: #4F46E5;   /* Indigo - Modern premium blue/purple */
+  --primary-light: #6366F1;
+  --primary-dark: #4338CA;
+
+  --bg: #F4F7FA;        /* Soft clean background */
+  --card: #FFFFFF;
+  
+  --text: #1F2937;      /* Neutral dark text */
+  --muted: #6B7280;     /* Subtle gray */
+  
+  --error: #DC2626;     /* Clean red */
+  --success: #16A34A;   /* Green for success */
+  --warning: #F59E0B;   /* Amber */
+
+  --shadow: 0 6px 20px rgba(0,0,0,0.05); /* Soft modern shadow */
 }
 
 /* 🧱 GLOBAL RESET + BASIC SETTINGS */
@@ -18,16 +27,13 @@ html, body {
 }
 
 /* 🖋️ MAIN PAGE STYLE */
-body {
-  margin: 0;
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  background: var(--bg);     /* Use background color variable */
-  color: var(--text);        /* Use main text color */
-  line-height: 1.4;          /* Adds some space between lines for better readability */
-
-  /* Smoother text rendering on screens */
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+body.dark {
+  --bg: #0F172A;         /* Navy dark (premium dark mode) */
+  --card: #1E293B;
+  --text: #F1F5F9;
+  --muted: #94A3B8;
+  --primary: #818CF8;
+  --primary-dark: #6366F1;
 }
 
 /* 📦 CONTAINER CLASS (Used for header/footer sections) */

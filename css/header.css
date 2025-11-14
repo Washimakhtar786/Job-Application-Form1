@@ -1,11 +1,7 @@
 /* 🌍 SITE HEADER BASE STYLE */
 .site-header {
-  background: var(--card);                      /* White background (from base.css) */
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);    /* Light shadow below header */
-  position: sticky;                             /* Header stays on top while scrolling */
-  top: 0;                                       /* Stick to top */
-  z-index: 1000;                                /* Keep above other elements */
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Thin border for separation */
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
 }
 
 /* 📦 INNER CONTAINER – keeps header content aligned nicely */
@@ -113,4 +109,10 @@ body.dark .main-nav a:hover {
 
 body.dark .icon-btn {
   border: 1px solid rgba(255, 255, 255, 0.15);  /* Light border in dark mode */
+}
+
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(255,255,255,0.2);
 }
