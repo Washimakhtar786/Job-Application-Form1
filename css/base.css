@@ -14,19 +14,11 @@ html {
 
 
 body {
-    display: flex;
-    justify-content: center;  /* Horizontal center */
-    align-items: center;       /* Vertical center */
-    min-height: 100vh;
-    
-    margin: 0;         /* Full height */
-    
-    padding: 0;
-    height: 100vh;
-    
-   
-    align-items: center;
-    background: #eef3ff; /* light background */
+    display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
 }
 
 /* Ensure the card stays centered */
