@@ -1,93 +1,94 @@
-/* 🌤️ PAGE BACKGROUND & CENTERING */
-.thankyou {
-  display: flex;                   /* Use flexbox to center the card */
-  align-items: center;             /* Vertically center */
-  justify-content: center;         /* Horizontally center */
-  min-height: 80vh;                /* Take 80% of the viewport height */
-  background: var(--bg);           /* Light gray background from base.css */
-  padding: 1rem;                   /* Add small padding on small screens */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
-/* 🪧 WHITE CARD DESIGN */
-.form-container,
-.thankyou-card {
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
-  transition: transform 0.2s ease;
+/* Page Wrapper */
+.thankyou-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eef2ff, #c7d2fe);
+  padding: 20px;
 }
 
-.form-container:hover {
-  transform: translateY(-2px);
+/* Thank You Box */
+.thankyou-box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 18px;
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease-in-out;
 }
 
-
-/* 🏷️ MAIN HEADING */
-.thankyou-card h1 {
-  color: var(--primary);           /* Blue color from your theme */
-  margin-bottom: 1rem;             /* Space below heading */
-  font-size: 2rem;                 /* Slightly larger font */
-  font-weight: 700;                /* Bold for importance */
+/* Icon */
+.thankyou-box img {
+  width: 130px;
+  margin-bottom: 20px;
 }
 
-/* 💬 PARAGRAPH TEXT */
-.thankyou-card p {
-  color: var(--text);              /* Dark gray text color */
-  margin-bottom: 1rem;             /* Space between paragraphs */
-  font-size: 1rem;                 /* Normal size */
-  line-height: 1.6;                /* Easy-to-read spacing between lines */
+/* Heading */
+.thankyou-box h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
 }
 
-/* 🔵 BUTTON STYLE */
-.thankyou-card .btn {
-  display: inline-block;           /* Let button stay in line */
-  background: var(--primary);      /* Blue background */
-  color: white;                    /* White text */
-  padding: 0.8rem 1.5rem;          /* Comfortable padding */
-  border-radius: 8px;              /* Rounded corners */
-  text-decoration: none;           /* Remove underline from link */
-  font-weight: 600;                /* Slightly bold text */
-  transition: background 0.3s ease, transform 0.2s ease;
+/* Message */
+.thankyou-box p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 25px;
+  line-height: 1.6;
 }
 
-/* ✨ BUTTON HOVER EFFECT */
-.thankyou-card .btn:hover {
-  background: #0056b3;             /* Darker blue when hovered */
-  transform: translateY(-2px);     /* Slight lift-up animation */
+/* Button */
+.btn-home {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
 }
 
-/* ⚙️ MUTED TEXT BELOW BUTTON */
-.muted {
-  color: var(--muted);             /* Lighter gray */
-  font-size: 0.9rem;               /* Smaller font */
+.btn-home:hover {
+  background: #4338ca;
 }
 
-/* 📱 RESPONSIVE DESIGN */
-@media (max-width: 600px) {
-  .thankyou-card {
-    padding: 1.5rem;               /* Reduce padding on smaller devices */
-  }
-
-  .thankyou-card h1 {
-    font-size: 1.6rem;             /* Slightly smaller heading */
-  }
-
-  .thankyou-card p {
-    font-size: 0.95rem;            /* Slightly smaller text */
-  }
+/* Dark Mode */
+body.dark .thankyou-wrapper {
+  background: #0f172a;
 }
 
-/* 🎞️ FADE-IN ANIMATION */
-body {
-  animation: fadePage 0.4s ease;
+body.dark .thankyou-box {
+  background: #1e293b;
+  color: #fff;
 }
 
-@keyframes fadePage {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+body.dark .thankyou-box h1 {
+  color: #fff;
+}
+
+body.dark .thankyou-box p {
+  color: #cbd5e1;
+}
+
+body.dark .btn-home {
+  background: #6366f1;
+}
+
+body.dark .btn-home:hover {
+  background: #818cf8;
 }
