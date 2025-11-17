@@ -1,226 +1,38 @@
-/* FULL PAGE CENTER */
-body {
-  margin: 0;
-  padding: 0;
-  font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #4b79a1, #283e51);
-  height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+body { display: flex; flex-direction: column; min-height:100vh; }
 
-/* FORM CARD */
 .form-container {
-  width: 420px;
-  background: rgba(255, 255, 255, 0.15);
-  padding: 30px;
-  border-radius: 18px;
-  backdrop-filter: blur(12px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
-  color: white;
-  animation: fadeIn 0.6s ease-in-out;
+  max-width: 600px;
+  background-color: var(--background);
+  margin: 3rem auto;
+   
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(145, 17, 17, 0.08);
 }
-
-/* CARD TITLE */
+@media (max-width: 600px) {
+  .form-container { margin:1rem; padding:1.5rem; }
+}
+/* Always keep form heading black */
+.form-container h2,
+.form-step h3 {
+  color: #000 !important;
+}
+/* Fix Job Application heading size and spacing */
 .form-container h2 {
-  text-align: center;
-  margin-bottom: 20px;
-  font-size: 26px;
-}
-
-/* INPUT FIELDS */
-.form-container input,
-.form-container textarea,
-.form-container select {
-  width: 100%;
-  padding: 12px;
-  border-radius: 10px;
-  border: none;
-  margin-bottom: 18px;
-  font-size: 15px;
-  outline: none;
-  background: rgba(255, 255, 255, 0.8);
-}
-
-/* BUTTONS */
-.button-group {
-  display: flex;
-  justify-content: space-between;
-}
-
-button {
-  width: 48%;
-  padding: 10px 15px;
-  border: none;
-  border-radius: 10px;
-  background: #ffffff;
-  color: #333;
-  font-size: 15px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-button:hover {
-  background: #d9d9d9;
-}
-
-/* ERROR MESSAGE */
-.error {
-  color: #ffdddd;
-  font-size: 14px;
-  margin-top: -12px;
-  margin-bottom: 12px;
-}
-
-/* ANIMATION */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* form.css — guaranteed centered card + attractive look */
-
-/* Ensure page root fills viewport */
-html, body {
-  height: 100%;
-}
-
-/* Outer full-screen center container */
-#app-center {
-  position: fixed;
-  inset: 0;                      /* top:0; right:0; bottom:0; left:0 */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  background: linear-gradient(180deg, #0f172a 0%, rgba(15,23,42,0.6) 60%); /* subtle gradient */
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Card */
-.center-card {
-  width: 100%;
-  max-width: 720px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,250,255,0.96));
-  border-radius: 16px;
-  padding: 28px;
-  box-shadow: 0 20px 50px rgba(2,6,23,0.35);
-  display: block;
-  transition: transform .28s ease, box-shadow .28s ease;
-  color: #0b1220;
-}
-
-/* Hover lift */
-.center-card:hover { transform: translateY(-4px); }
-
-/* Card header */
-.card-head { text-align: center; margin-bottom: 14px; }
-.mini-logo { height: 44px; width: auto; border-radius:10px; display:inline-block; margin-bottom:8px; }
-.card-title { font-size: 1.5rem; margin: 6px 0; font-weight: 700; color: var(--card-title, #0b1220); }
-.card-sub { font-size: 0.95rem; color: #6b7280; margin-top: 4px; }
-
-/* Step title */
-.step-title { font-size: 1.05rem; margin: 6px 0 12px; font-weight: 600; color:#111827; }
-
-/* Inputs */
-.center-card input[type="text"],
-.center-card input[type="email"],
-.center-card input[type="tel"],
-.center-card input[type="number"],
-.center-card input[type="file"],
-.center-card textarea {
-  width: 100%;
-  padding: 12px 14px;
-  border-radius: 10px;
-  border: 1px solid rgba(15,23,42,0.06);
-  background: #fff;
-  font-size: 0.95rem;
-  margin-bottom: 14px;
-  box-shadow: inset 0 1px 3px rgba(2,6,23,0.03);
-  color: #0b1220;
-}
-
-/* Textarea */
-.center-card textarea { min-height: 96px; resize: vertical; }
-
-/* Focus state */
-.center-card input:focus,
-.center-card textarea:focus {
-  outline: none;
-  border-color: #4f46e5;
-  box-shadow: 0 8px 24px rgba(79,70,229,0.08);
-}
-
-/* Buttons row */
-.form-actions {
-  display: flex;
-  gap: 10px;
-  justify-content: flex-end;
-  margin-top: 8px;
-}
-
-/* Buttons */
-.btn {
-  padding: 10px 14px;
-  border-radius: 10px;
+  font-size: 1.6rem;        /* smaller heading */
   font-weight: 600;
-  cursor: pointer;
-  border: 1px solid transparent;
-  background: transparent;
-  transition: transform .12s ease, box-shadow .12s ease;
+  margin-top: 0.4rem;       /* reduce top gap */
+  margin-bottom: 0.8rem;    /* reduce space below heading */
+  text-align: center;
 }
 
-.btn--primary {
-  background: linear-gradient(135deg,#4F46E5,#6366F1);
-  color: #fff;
-  box-shadow: 0 12px 30px rgba(79,70,229,0.18);
+/* Reduce space between progress bar and Step title */
+.progress-bar {
+  margin: 0.4rem 0 1.2rem;  /* reduce top + bottom spacing */
 }
 
-/* Prev button style */
-.btn.prev {
-  background: #f3f4f6;
-  color: #0b1220;
-  border: 1px solid rgba(15,23,42,0.06);
-}
-
-/* Small screen adjustments */
-@media (max-width: 520px) {
-  .center-card { padding: 20px; border-radius: 12px; }
-  .form-actions { flex-direction: column-reverse; gap: 8px; }
-  .btn { width: 100%; }
-}
-
-/* Hidden utility */
-.hidden { display:none !important; }
-
-/* Progress bar style (if present) */
-.progress-bar { height: 10px; background: #eef2ff; border-radius: 999px; overflow: hidden; margin-bottom: 16px; }
-#progress { width: 25%; height:100%; background: linear-gradient(90deg,#4F46E5,#6366F1); transition: width .36s ease; }
-
-/* Error style */
-.error { color: #dc2626; font-size: 0.9rem; margin-top: 6px; }
-
-#app-center {
-  display: flex;
-  justify-content: center;   /* horizontal center */
-  align-items: center;       /* vertical center */
-  height: 100vh;             /* full screen height */
-  padding: 20px;
-  background: #f5f7fa;       /* optional light bg */
-}
-
-.center-card {
-  width: 100%;
-  max-width: 480px;          /* control form width */
-  background: #fff;
-  padding: 30px;
-  border-radius: 16px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+/* Reduce spacing before Step 1: Personal Info */
+.form-step h3 {
+  margin-top: 0.2rem !important;
+  margin-bottom: 1rem;
 }

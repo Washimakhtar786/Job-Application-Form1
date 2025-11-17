@@ -1,94 +1,116 @@
-/* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
-}
-
-/* Page Wrapper */
-.thankyou-wrapper {
-  min-height: 100vh;
+thankyou.css -------->         body {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+
+  /* 🌄 Your Background Image */
+  background: url("https://lh3.googleusercontent.com/gg-dl/ABS2GSl_yTT88jxhX_9lEpbNxu9U6m2KblRVer2o7BoVGkwnSdo0B9UNHep7CVEWTO4gLG5F2E8oh9g_1aPrB86vOZnRZd9t0rs0I2uotindQluRyobN6e9zPvIvB4aN5e1OrySed4CKZMeaq1EHCRA5M7HpHSGarQy-qslMbcXoB6FyOjsB=s1024-rj")
+              no-repeat center center / cover;
+
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Ensure header stays at top */
+.site-header, 
+#header {
+  flex-shrink: 0;
+}
+
+/* Center thank-you card perfectly */
+main.thankyou {
+  flex: 1;
+  display: flex;
   justify-content: center;
-  background: linear-gradient(135deg, #eef2ff, #c7d2fe);
-  padding: 20px;
-}
-
-/* Thank You Box */
-.thankyou-box {
-  background: white;
-  padding: 40px 50px;
-  border-radius: 18px;
-  text-align: center;
+  align-items: center;
+  padding: 40px 20px;
   width: 100%;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   THANK YOU CARD
+========================== */
+.thankyou-card {
+  background: #fff;
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   max-width: 480px;
-  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
-  transition: 0.3s ease-in-out;
+  width: 100%;
+  animation: fadeIn 0.6s ease-in-out;
+  text-align: center;
 }
 
-/* Icon */
-.thankyou-box img {
-  width: 130px;
-  margin-bottom: 20px;
-}
-
-/* Heading */
-.thankyou-box h1 {
-  font-size: 30px;
+.thankyou-card h1 {
+  font-size: 2rem;
   font-weight: 700;
-  color: #1e293b;
-  margin-bottom: 10px;
+  color: #222;
+  margin-bottom: 15px;
 }
 
-/* Message */
-.thankyou-box p {
-  font-size: 16px;
-  color: #475569;
-  margin-bottom: 25px;
+.thankyou-card p {
+  color: #555;
+  margin-bottom: 20px;
   line-height: 1.6;
 }
 
-/* Button */
-.btn-home {
+/* Button styling */
+.btn {
   display: inline-block;
-  padding: 12px 25px;
-  background: #4f46e5;
-  color: white;
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: #fff;
   border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
   text-decoration: none;
-  transition: 0.3s;
+  font-weight: 500;
+  transition: 0.3s ease;
 }
 
-.btn-home:hover {
-  background: #4338ca;
+.btn:hover {
+  background-color: #1d4ed8;
 }
 
-/* Dark Mode */
-body.dark .thankyou-wrapper {
-  background: #0f172a;
+/* Muted text */
+.muted {
+  font-size: 0.9rem;
+  color: #777;
 }
 
-body.dark .thankyou-box {
-  background: #1e293b;
-  color: #fff;
+/* ==========================
+   FOOTER
+========================== */
+#footer,
+.site-footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #555;
 }
 
-body.dark .thankyou-box h1 {
-  color: #fff;
+#footer a,
+.site-footer a {
+  color: #2563eb;
+  text-decoration: none;
 }
 
-body.dark .thankyou-box p {
-  color: #cbd5e1;
+#footer a:hover,
+.site-footer a:hover {
+  text-decoration: underline;
 }
 
-body.dark .btn-home {
-  background: #6366f1;
-}
-
-body.dark .btn-home:hover {
-  background: #818cf8;
+/* ==========================
+   ANIMATIONS
+========================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
