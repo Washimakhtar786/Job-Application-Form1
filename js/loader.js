@@ -1,4 +1,4 @@
-// Load header & footer
+ // Load header & footer
 fetch("../components/header.html")
   .then(res => res.text())
   .then(data => {

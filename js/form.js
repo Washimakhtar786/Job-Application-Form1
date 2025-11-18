@@ -1,5 +1,8 @@
 // Select elements
-const form = document.querySelector("form");
+console.log("form.js loaded");
+
+
+const form = document.querySelector("#jobForm");
 const steps = document.querySelectorAll(".form-step");
 const progress = document.getElementById("progress");
 const leadershipField = document.querySelector(".leadership");
@@ -16,12 +19,17 @@ if (!localStorage.getItem("started")) {
 }
 
 // Load saved form data
+// Load saved form data
 if (localStorage.getItem("jobForm")) {
   const saved = JSON.parse(localStorage.getItem("jobForm"));
   Object.entries(saved).forEach(([key, value]) => {
-    if (form.elements[key]) form.elements[key].value = value;
+    // Don't restore file input value
+    if (form.elements[key] && form.elements[key].type !== "file") {
+      form.elements[key].value = value;
+    }
   });
 }
+
 
 // Show form step
 function showStep(index) {
